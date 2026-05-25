@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+release/
+.next/
+.turbo/
+
+# Test and coverage output
+coverage/
+test-results/
+playwright-report/
+
+# Local runtime data
+.local/
+cache/
+workspace/
+*.db
+*.sqlite
+*.sqlite3
+
+# Provider docs may contain signed example URLs or credential-like samples
+docs/yunwu-openapi.json
+docs/yunwu-openapi-exports/*.json
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

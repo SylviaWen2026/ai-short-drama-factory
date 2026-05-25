@@ -1,0 +1,29 @@
+{
+  "appId": "com.local.ai-short-drama-factory",
+  "productName": "AI Short Drama Factory",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "apps/desktop/dist/**/*",
+    "apps/web/dist/**/*",
+    "apps/server/dist/**/*",
+    "package.json",
+    "node_modules/**/*"
+  ],
+  "asarUnpack": [
+    "node_modules/ffmpeg-static/**/*"
+  ],
+  "win": {
+    "target": ["nsis"],
+    "artifactName": "${productName}-${version}-setup.${ext}",
+    "signAndEditExecutable": false,
+    "forceCodeSigning": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  }
+}

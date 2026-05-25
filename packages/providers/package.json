@@ -1,0 +1,17 @@
+{
+  "name": "@short-drama/providers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@short-drama/shared": "0.1.0"
+  },
+  "devDependencies": {}
+}
+
